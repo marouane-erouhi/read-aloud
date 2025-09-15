@@ -116,6 +116,16 @@ brapi.commands.onCommand.addListener(function(command) {
   else if (command == "rewind") {
     rewind()
       .catch(handleHeadlessError)
+  }else if(comman == "play-selection"){
+    Promise.resolve()
+      .then(function() {
+        if (tab && tab.id != -1) return detectTabLanguage(tab.id)
+        else return undefined
+      })
+      .then(function(lang) {
+        return playText(info.selectionText, {lang: lang})
+      })
+      .catch(handleHeadlessError)
   }
 })
 

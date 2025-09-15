@@ -83,6 +83,8 @@
     "rewind": {
       "suggested_key": {"default": "Alt+Comma"},
       "description": "rewind"
-    }
+    },
+    "play-selection":{"default": "Alt+S"},
+    "description": "read selected text"
   }
 }
